@@ -214,6 +214,125 @@
                 </ul>
             </div>
         </div>
+        <!--terms.html-->
+        <div>
+            <h1 class="page-title">Terms.html File</h1>
+            <p style="max-width: fit-content; padding-bottom: 20px;">This is the terms.html file for my task manager project. It is the page you see when you click on the "Terms and Conditions" link in the signup.html page.</p>
+            <!--Head section-->
+            <div>
+                <h2>My &lt;head&gt; Section</h2>
+                <p style="max-width: fit-content; padding-bottom: 20px;">Although my &lt;head&gt; section remains the same across all pages, it's important to ensure that each page has the correct meta tags and title.</p>
+                <pre class="code-block"><code>
+&lt;head&gt;
+    &lt;title&gt;Taskie - Terms and Conditions&lt;/title&gt;
+&lt;/head&gt;</code></pre>
+                <h3>Notes:</h3>
+                <ul style="list-style-type: disc; padding-left: 20px; line-height: 1.8; margin-bottom: 2rem;">
+                    <li>The title of the page is changed to "Taskie - Terms and Conditions" to reflect the purpose of this page.</li>
+                    <li>All other meta tags and links remain the same as in the index.html file.</li>
+                </ul>
+            </div>
+            <!--Body section-->
+            <div>
+                <h2>My &lt;body&gt; Section</h2>
+                <p style="max-width: fit-content; padding-bottom: 20px;">This is the &lt;body&gt; section of my terms.html file. It contains the main content of the page, including the header, main content, and footer.</p>
+                <pre class="code-block"><code>
+&lt;body&gt;
+    &lt;main class="app-card"&gt;
+            &lt;a href="signup.html" class="back-btn-link"&gt;&larr; Back&lt;/a&gt;
+            &lt;h3 id="terms-modal" class="modal-overlay hidden"&gt;Terms and Conditions&lt;/h3>
+            <!-- Terms and Conditions Modal -->
+                &lt;div class="modal-content"&gt;
+                    &lt;div class="modal-body"&gt;
+                        &lt;p&gt;By using this application, you agree to the following terms and conditions...&lt;/p&gt;
+                        &lt;p&gt;1. &lt;strong&gt;Password Privacy:&lt;/strong&gt; I cannot read your password. It is encrypted and stored securely by Supabase, and I have no way to access it.&lt;/p&gt;
+                        &lt;p&gt;2. &lt;strong&gt;Data Sales:&lt;/strong&gt; I do not sell your personal data to third parties under any circumstances.&lt;/p&gt;
+                        &lt;p&gt;3. &lt;strong&gt;Zero Tracking:&lt;/strong&gt; I have absolutely no interest in tracking your activities or snooping on your daily life.&lt;/p&gt;
+                        &lt;p&gt;4. &lt;strong&gt;Data Deletion:&lt;/strong&gt; If you ever wish to delete your account, you can do so by contacting me, and I will promptly remove all your data from the system.&lt;/p&gt;
+                        &lt;p&gt;5. &lt;strong&gt;Legal Disclaimer:&lt;/strong&gt; If your task list contains any illegal or harmful content, I cannot be held accountable for storing that information, or any damages, because I am not a lawyer and it is none of my business.&lt;/p&gt;
+                        &lt;p&gt;6. &lt;strong&gt;Changes to Terms:&lt;/strong&gt; I reserve the right to update these terms and conditions at any time. Any changes will be communicated to users through the application.&lt;/p&gt;
+                        &lt;p&gt;7. &lt;strong&gt>Contact Information:&lt;/strong&gt; My favourite podcast is Rotten Mango. If you have any questions or concerns regarding these terms and conditions, please contact me at &lt;a href="mailto:sartyndafy@gmail.com"&gt;sartyndafy@gmail.com&lt;/a&gt;.&lt;/p&gt;
+                        &lt;p&gt;8. &lt;strong&gt;Acceptance of Terms:&lt;/strong&gt; By using this application, you acknowledge that you have read, understood, and agreed to these terms and conditions.&lt;/p&gt;
+                        &lt;p&gt;9. &lt;strong&gt;Governing Law:&lt;/strong&gt; These terms and conditions are governed by the laws of the jurisdiction in which the application is operated.&lt;/p&gt;
+                        &lt;p&gt;10. &lt;strong&gt;Service Availability:&lt;/strong&gt: I strive to keep the application available and functional, but I cannot guarantee uninterrupted service. Keep your tasks tidy and enjoy managing your productivity!&lt;/p&gt;
+                    &lt;/div&gt;
+                    &lt;a href="signup.html?read_terms=true" id="close-terms-btn" class="btn-primary-link"&gt;I have read and agree to the terms and conditions&lt;/a&gt;
+                &lt;/div&gt;
+        &lt;/main&gt;
+
+        &lt;script type="module" src="signup.js"&gt;
+        &lt;/script&gt;
+&lt;/body&gt;</code></pre>
+                <h3>Notes:</h3>
+                <ul style="list-style-type: disc; padding-left: 20px; line-height: 1.8; margin-bottom: 2rem;">
+                    <li>The terms and conditions are displayed in a modal overlay.</li>
+                    <li>The user must agree to the terms and conditions before proceeding with the signup process.</li>
+                    <li>The "I have read and agree to the terms and conditions" button is linked to the signup page with a query parameter indicating that the terms have been read.</li>
+                    <li>This file also contains the signup form and related JavaScript functionality. Not all javascript is kept in a single file, so it's important to keep track of all the files and name them appropriately.</li>
+                </ul>
+            </div>
+        </div>
+        <!--Login.html-->
+        <div>
+            <h1 class="page-title">login.html file</h1>
+            <p style="max-width: fit-content; padding-bottom: 20px;">This page is only displayed if a user has confirmed their email and has already signed up.</p>
+            <!--Head section-->
+            <div>
+                <h2>My &lt;head&gt; section</h2>
+                <p style="max-width: fit-content; padding-bottom: 20px;">Although my &lt;head&gt; section remains the same across all pages, it's important to ensure that each page has the correct meta tags and title.</p>
+                <pre class="code-block"><code>
+&lt;head&gt;
+    &lt;title&gt;Taskie - Login&lt;/title&gt;
+&lt;/head&gt;</code></pre>
+                <h3>Notes:</h3>
+                <ul style="list-style-type: disc; padding-left: 20px; line-height: 1.8; margin-bottom: 2rem;">
+                    <li>The title of the page is changed to "Taskie - Login" to reflect the purpose of this page.</li>
+                    <li>All other meta tags and links remain the same as in the index.html file.</li>
+                </ul>
+            </div>
+            <!--Body section-->
+            <div>
+                <h2>My &lt;body&gt; Section</h2>
+                <p style="max-width: fit-content; padding-bottom: 20px;">This is the &lt;body&gt; section of my terms.html file. It contains the main content of the page, including the header, main content, and footer.</p>
+                <pre class="code-block"><code>
+&lt;body&gt;
+    &lt;h1&gt;Taskie - Login&lt;/h1&gt;
+    &lt;p&gt;Welcome back! Please log in to access your tasks.&lt;/p&gt;
+
+    &lt;main class="app-card"&gt;
+    <!-- Returning user login view -->
+        &lt;a href="index.html" class="back-btn-link" style="padding-top: 10px;"&gt;&larr; Back&lt;/a&gt;
+            &lt;h2&gt;Login&lt;/h2&gt;
+            &lt;form id="login-form"&gt;
+                &lt;div class="input-group"&gt;
+                    &lt;label for="login-email"&gt;Email:&lt;/label&gt;
+                    &lt;input type="email" id="login-email" name="email" required&gt;
+                &lt;/div&gt;
+
+                &lt;div class="input-group"&gt;
+                    &lt;label for="login-password"&gt;Password&lt;/label&gt;
+                    &lt;input type="password" id="login-password" name="password" required placeholder="••••••••"&gt;
+                &lt;/div&gt;
+
+                &lt;a href="dash.html"&gt;
+                    &lt;button type="submit" id="login-submit-btn" class="btn-primary"&gt;Log In&lt;/button&gt;
+                &lt;/a&gt;
+            &lt;/form&gt;
+
+            &lt;div class="auth-toggle"&gt;
+                &lt;span&gt;Don't have an account?&lt;/span&gt;
+                &lt;a href="signup.html" class="back-btn-link"&gt;Sign Up&lt;/a&gt;
+            &lt;/div&gt;
+    &lt;/main&gt;
+
+    &lt;script type="module" src="login.js"&gt;&lt;/script&gt;
+&lt;/body&gt;</code></pre>
+                <h3>Notes:</h3>
+                <ul style="list-style-type: disc; padding-left: 20px; line-height: 1.8; margin-bottom: 2rem;">
+                    <li>There's not much to explain on this page if you understand <code>signup.html</code>.</li>
+                </ul>
+            </div>
+        </div>
         
         
         <address style="font-size: 18px; padding-top: 40px;" title="That's my email address!">Email me at <a href="mailto:sartyndafy@gmail.com" style="color: #45171b;" class="regular-links">sartyndafy@gmail.com</a> if you experience any issues.</address>
