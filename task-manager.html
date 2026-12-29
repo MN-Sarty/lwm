@@ -333,7 +333,135 @@
                 </ul>
             </div>
         </div>
-        
+        <!--dash.html-->
+        <div>
+            <h1 class="page-title">dash.html file</h1>
+            <p style="max-width: fit-content; padding-bottom: 20px;">This page is only displayed if a user has confirmed their email and has already signed up.</p>
+            <!--Head section-->
+            <div>
+                <h2>My &lt;head&gt; section</h2>
+                <p style="max-width: fit-content; padding-bottom: 20px;">Although my &lt;head&gt; section remains the same across all pages, it's important to ensure that each page has the correct meta tags and title.</p>
+                <pre class="code-block"><code>
+&lt;head&gt;
+    &lt;title&gt;Taskie - Dashboard&lt;/title&gt;
+&lt;/head&gt;</code></pre>
+                <h3>Notes:</h3>
+                <ul style="list-style-type: disc; padding-left: 20px; line-height: 1.8; margin-bottom: 2rem;">
+                    <li>The title of the page is changed to "Taskie - Dashboard" to reflect the purpose of this page.</li>
+                    <li>All other meta tags and links remain the same as in the index.html file.</li>
+                </ul>
+            </div>
+            <!--Body section-->
+            <div>
+                <h2>My &lt;body&gt; Section</h2>
+                <p style="max-width: fit-content; padding-bottom: 20px;">This is the &lt;body&gt; section of my dash.html file. It contains the main content of the page, including the header, main content, and footer. This will also be divided into 2 parts so that you can follow the code easily.</p>
+                <pre class="code-block"><code>
+&lt;body&gt;
+    &lt;nav class="top-nav"&gt;
+        &lt;!--Logo--&gt;
+        &lt;div class="nav-brand"&gt;
+            &lt;img src="images/sublogo.png" alt="Alternative Taskie Logo" class="app-logo"&gt;
+            &lt;span class="app-title"&gt;Taskie&lt;/span&gt;
+        &lt;/div&gt;
+
+        &lt;!--User profile Section--&gt;
+        &lt;div class="nav-user"&gt;
+            &lt;button class="user-dropdown-btn" id="user-menu-toggle"&gt;
+                &lt;img src="images/user.png" alt="Profile Picture" class="nav-profile-pic"&gt;
+            &lt;/button&gt;
+
+            &lt;!--Dropdown Menu--&gt;
+            &lt;div class="dropdown-menu hidden" id="user-dropdown"&gt;
+                &lt;div class="dropdown-header"&gt;
+                    &lt;strong id="dropdown-user-name"&gt;Loading...&lt;/strong&gt;
+                    &lt;span id="dropdown-user-email"&gt;user@example.com&lt;/span&gt;
+                &lt;/div&gt;
+                &lt;!-- Theme Selector Dots Container (Blue, Red, Green) --&gt;
+                &lt;div class="theme-dots-container"&gt;
+                    &lt;label class="theme-dot-switch" title="Click me ☺"&gt;
+                        &lt;input type="checkbox" id="blue-theme-toggle"&gt;
+                        &lt;span class="theme-dot blue-dot"&gt;&lt;/span&gt;
+                    &lt;/label&gt;
+    
+                    &lt;label class="theme-dot-switch" title="Click me ☺"&gt;
+                        &lt;input type="checkbox" id="red-theme-toggle"&gt;
+                        &lt;span class="theme-dot red-dot"&gt;&lt;/span&gt;
+                    &lt;/label&gt;
+                &lt;/div&gt;
+
+                &lt;div class="notification-toggle-wrapper"&gt;
+                        &lt;!--Toggle button comes first--&gt;
+                        &lt;label class="switch"&gt;
+                            &lt;input type="checkbox" id="notification-toggle"&gt;
+                            &lt;span class="slider"&gt;&lt;/span&gt;
+                        &lt;/label&gt;
+                        &lt;!-- Text comes after --&gt;
+                        &lt;span class="toggle-label"&gt;Enable reminders&lt;/span&gt;
+                    &lt;/div&gt;
+                    
+                &lt;button id="logout-btn" class="dropdown-item logout-item"&gt;Log Out&lt;/button&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/nav&gt;</code></pre>
+                    <h3>Notes:</h3>
+                    <ul style="list-style-type: disc; padding-left: 20px; line-height: 1.8; margin-bottom: 2rem;">
+                        <li>The navigation bar contains the logo, user profile section, and dropdown menu.</li>
+                        <li>The dropdown menu includes the user's name, email, theme selector, notification toggle, and logout button.</li>
+                        <li>The theme selector allows users to switch between blue and red themes.</li>
+                        <li>The notification toggle enables or disables reminders for tasks.</li>
+                        <li>The logo is an image that you choose and the title, in this case Taskie, is usually the name of your site.</li>
+                        <li>User profile section: When clicked, this button allows you to view the dropdown menu which contains the user's email fetched by the database, the options of themes to  choose from, the option to enable or disable notifications, and the log out button.</li>
+                        <li>Dropdown menu: This menu appears when the user clicks on the profile button and provides options for theme selection, notification settings, and logout. The text "Loading..." is displayed while the menu is loading.</li>
+                    </ul>
+                <h3>The second part of the &lt;body&gt; section</h3>
+                <pre class="code-block"><code>
+    &lt;!--Dashboard main area--&gt;
+    &lt;main class="dash-container"&gt;
+        &lt;!--Header and action section--&gt;
+        &lt;header class="dash-header"&gt;
+            &lt;div class="welcome-section"&gt;
+                &lt;h1 id="welcome-title" title="Yes, we know your name ☺" style="font-size: 30px"&gt;
+                    Welcome... ♥
+                &lt;/h1&gt;
+            &lt;/div&gt;
+            &lt;!--Create task group--&gt;
+            &lt;div class="action-bar"&gt;
+                &lt;form id="create-group-form" class="group-form"&gt;
+                    &lt;input 
+                        type="text"
+                        id="group-name-input"
+                        placeholder="Enter group name..."
+                        required
+                        autocomplete="off"
+                    /&gt;
+                    &lt;button type="submit" class="btn-create"&gt;+ Create Group&lt;/button&gt;
+                &lt;/form&gt;
+            &lt;/div&gt;
+        &lt;/header&gt;
+        &lt;!--Group cards grid--&gt;
+        &lt;section id="groups-container" class="groups-grid"&gt;
+            &lt;!--Groups will render here--&gt;
+        &lt;/section&gt;
+    &lt;/main&gt;
+    &lt;!--function to enable touch and hold reorganising--&gt;
+    &lt;script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.0/Sortable.min.js"&gt;&lt;/script&gt;
+    &lt;script type="module" src="dash.js"&gt;&lt;/script&gt;
+
+    &lt;p style="font-size: 18px;" title="Please contact me..."&gt;Facing issues?&lt;/p&gt;   
+        &lt;address style="font-size: 18px;" title="That's my email address!"&gt;
+            Email me at &lt;a href="mailto:sartyndafy@gmail.com" class="mail-link"&gt;sartyndafy@gmail.com&lt;/a&gt;
+        &lt;/address&gt;
+&lt;/body&gt;</code></pre>
+                    <h3>Notes:</h3>
+                    <ul style="list-style-type: disc; padding-left: 20px; line-height: 1.8; margin-bottom: 2rem;">
+                        <li>Dashboard main area: This section is separate from the header section, because when you scroll, the header remains fixed at the top.</li>
+                        <li>Header and action section: This section contains the welcome message and the form to create new task groups.</li>
+                        <li>Create task group: In this section, you can add a new task group by entering a name and clicking the "Create Group" button. These inputs are all defined in the code in the <code>&lt;input&gt;</code> element.</li>
+                        <li>Group cards grid: This section displays the task groups in a grid layout. The groups will be rendered dynamically (AKA, from the database) based on the user's data.</li>
+                        <li><code>&lt; script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.0/Sortable.min.js"&gt;&lt;/script&gt;</code>: This script enables drag-and-drop functionality for reorganizing task groups. This line of code will be further explained in the JavaScript file.</li>
+                    </ul>
+            </div>
+        </div>
         
         <address style="font-size: 18px; padding-top: 40px;" title="That's my email address!">Email me at <a href="mailto:sartyndafy@gmail.com" style="color: #45171b;" class="regular-links">sartyndafy@gmail.com</a> if you experience any issues.</address>
     </main>
